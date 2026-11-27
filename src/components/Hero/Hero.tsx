@@ -162,7 +162,7 @@ const Hero = () => {
         >
           <div className="absolute -inset-3 rounded-[2rem] bg-emerald-900/90" />
           <img
-            src="https://res.cloudinary.com/dhivn2ahm/image/upload/v1792395695/Gemini_Generated_Image_csruf5csruf5csru_1_oiah8y.jpg"
+            src="https://res.cloudinary.com/dopqya6w6/image/upload/v1795764430/WhatsApp_Image_2026-11-18_at_15.58.39.jpg"
             alt="Abdou Aziz Diop"
             className="relative aspect-[4/5] w-full rounded-[1.7rem] object-cover object-top"
           />
